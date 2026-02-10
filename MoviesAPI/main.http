@@ -1,0 +1,9 @@
+﻿@baseUrl = https://localhost:7157
+
+###
+GET {{baseUrl}}/
+Accept: text/plain
+
+###
+GET {{baseUrl}}/movies
+Accept: application/json
